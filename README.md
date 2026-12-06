@@ -14,14 +14,12 @@
 
 ### Try Free in Your Browser — Or Own the Full All-in-One Excel Engine Forever
 
-Test a deal right now in your browser, preview the spreadsheet layout in Google Sheets, or download the complete offline `.xlsx` workbook with a **one-time purchase** (no monthly subscriptions, backed by a **30-day, no-questions-asked money-back guarantee**):
+Test a deal right now in your browser, or download the complete offline `.xlsx` workbook with a **one-time purchase** (no monthly subscriptions, backed by a **30-day, no-questions-asked money-back guarantee**):
 
 - 🌐 **[Launch the Free Online Real Estate Pro Forma & Cash Flow Calculator](https://hyvoid.github.io/Real-Estate-Valuation-all-in-one-calculator/)**
   No signup. No installation. Run a fast single-deal valuation and cash-flow check right in your browser.
 - 📥 **[Get the Reusable All-in-One Excel Investment Calculator (.XLSX) — One-Time Purchase](https://theseusworkshop.com/l/enrvgk?utm_source=github&utm_medium=GitHub%20README)**
   Own the complete offline 60-month engine for unlimited copy-paste deal comparisons, 1-click Base/Optimistic/Downside stress testing, debt & VAT timing, and bank-ready dashboards. *30-day money-back guarantee.*
-- 👀 **[Inspect the Spreadsheet Layout on Google Sheets](https://docs.google.com/spreadsheets/d/1pG1hhhGgFl-5VvMzFlIT3IyEZmj6I0tm/edit?usp=sharing&ouid=108770714531989318327&rtpof=true&sd=true)**
-  Explore all 4 modular tabs, scenario toggles, and outputs before buying. *(Note: Google Sheets preview may display occasional `#NAME?` compatibility warnings that do not occur when opened in Microsoft Excel.)*
 
 > 💡 *Just need a quick 5-minute static Go/No-Go filter for a land subdivision or small townhouse site first? Start with our **[Free ($0+) Real Estate Development Deal Screening Tool](https://github.com/HyVoid/real-estate-development-feasibility-excel)**—then bring your `PASS` deals here to model full 60-month cash flow, debt, and tax timing.*
 
