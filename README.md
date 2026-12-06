@@ -16,7 +16,7 @@
 
 Test a deal right now in your browser, or download the complete offline `.xlsx` workbook with a **one-time purchase** (no monthly subscriptions, backed by a **30-day, no-questions-asked money-back guarantee**):
 
-- 🌐 **[Launch the Free Online Real Estate Pro Forma & Cash Flow Calculator](https://hyvoid.github.io/Real-Estate-Valuation-all-in-one-calculator/)**
+- 🌐 **[Launch the Free Online Real Estate Pro Forma & Cash Flow Calculator](https://hyvoid.github.io/Real-Estate-Valuation/)**
   No signup. No installation. Run a fast single-deal valuation and cash-flow check right in your browser.
 - 📥 **[Get the Reusable All-in-One Excel Investment Calculator (.XLSX) — One-Time Purchase](https://theseusworkshop.com/l/enrvgk?utm_source=github&utm_medium=GitHub%20README)**
   Own the complete offline 60-month engine for unlimited copy-paste deal comparisons, 1-click Base/Optimistic/Downside stress testing, debt & VAT timing, and bank-ready dashboards. *30-day money-back guarantee.*
@@ -91,7 +91,7 @@ Stop buying separate, incompatible spreadsheets for every deal type. One modular
 
 You do not need Excel modeling skills to get institutional-grade answers. **Every calculation rule, dynamic timeline, and debt schedule is already pre-built—you never even need to double-click a cell corner to drag formulas.**
 
-1. **Test Your Deal in 60 Seconds (Free Browser Preview):** Open the [Free Online Real Estate Deal Calculator](https://hyvoid.github.io/Real-Estate-Valuation-all-in-one-calculator/) to pick your strategy and test baseline numbers.
+1. **Test Your Deal in 60 Seconds (Free Browser Preview):** Open the [Free Online Real Estate Deal Calculator](https://hyvoid.github.io/Real-Estate-Valuation/) to pick your strategy and test baseline numbers.
 2. **Select Strategy & Scenario (`01_Setup_Scenarios`):** In the `.xlsx` workbook, choose your investment mode and Base/Optimistic/Downside settings.
 3. **Copy-Paste Your Deal Numbers (`02_Assumptions`):** Drop in purchase price, closing costs, rent roll, operating expenses, rehab schedule, and loan terms. The 60-month engine (`03_Calculation_Engine`) updates automatically.
 4. **Review Your Executive Dashboard (`04_Dashboard`) & Decide:** Check monthly cash burn, Peak Equity, DSCR, Levered `XIRR`, and Equity Multiple in one view—ready to save per property or hand straight to a bank or JV partner.
