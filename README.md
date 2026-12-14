@@ -292,7 +292,7 @@ Related tools that support adjacent stages of real estate underwriting, lending,
 - **[real-estate-development-feasibility-excel](https://github.com/HyVoid/real-estate-development-feasibility-excel)** — Quick static feasibility screening to determine the maximum land price for a residential subdivision or townhouse build before full monthly modeling.
 - **[Multifamily-Value-Add-Acquisition-Model](https://github.com/HyVoid/Multifamily-Value-Add-Acquisition-Model)** — Dedicated 5+ unit apartment acquisition model for unit-by-unit rent roll rollovers, CapEx pacing, and LTV/DSCR/Debt Yield loan sizing.
 - **[RTL_Loan_Sizer_Pricer](https://github.com/HyVoid/RTL_Loan_Sizer_Pricer)** — Sizes and prices bridge or fix-and-flip loans across borrower and collateral scenarios.
-- **[construction-job-costing-excel-template](https://github.com/HyVoid/construction-job-costing-excel-template)** — Tracks project-level job costs and contractor margins once a rehab or build moves into active site execution.
+- **[construction-Contractor-Estimating](https://github.com/HyVoid/construction-Contractor-Estimating)** — Tracks project-level job costs and contractor margins once a rehab or build moves into active site execution.
 - **[UK-residential-construction-estimating](https://github.com/HyVoid/UK-residential-construction-estimating)** — Estimates UK residential build margins across trade rates, waste factors, and site logistics.
 
 ---
