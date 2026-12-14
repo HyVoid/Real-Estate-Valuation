@@ -269,7 +269,7 @@ This product is maintained and improved through practical use and user feedback.
 
 - **Questions & workflow fit:** [Ask a question](https://github.com/HyVoid/business-decision-toolbox/discussions/categories/questions)
 - **Ideas & improvements:** [Suggest an improvement](https://github.com/HyVoid/business-decision-toolbox/discussions/categories/ideas)
-- **Report a bug or issue:** [Open the product issue form](https://github.com/HyVoid/Real-Estate-Valuation-all-in-one-calculator/issues/new?template=bug-report.yml) *(include the affected workflow, Excel/OS environment, and synthetic reproduction steps)*
+- **Report a bug or issue:** [Open the product issue form](https://github.com/HyVoid/Real-Estate-Valuation/issues/new?template=bug-report.yml) *(include the affected workflow, Excel/OS environment, and synthetic reproduction steps)*
 - **Product updates & changelog:** [Follow product updates](https://github.com/HyVoid/business-decision-toolbox/discussions/categories/product-updates)
 
 _Privacy reminder: Share anonymized or synthetic examples only. Do not post property-owner, tenant, borrower, lender, supplier, or transaction records, nor attach unredacted rent rolls, bank statements, loan agreements, invoices, contracts, identity documents, or credentials in public GitHub Issues or Discussions. For the browser trial experience, do not enter confidential or production deal data unless you have independently reviewed its current privacy and data-handling behavior; this README does not claim that browser inputs are processed strictly locally or never transmitted or retained._
